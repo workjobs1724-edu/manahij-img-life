@@ -1,1 +1,1 @@
-# manahij-img-life
+Source images for the manahij book pages.
